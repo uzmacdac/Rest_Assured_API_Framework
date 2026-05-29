@@ -15,7 +15,7 @@ Scenario Outline: Verify if Place is being successfully added using AddPlaceAPI
 		#| BBHouse | Spanish  | Sea Cross Center  |
 		
 	
-@DeletePlace		
+@DeletePlace	 @Regression	
 Scenario: Verify that if Delete Place Functionality is working 
 	Given DeletePlace Payload 
 	When user calls "DeletePlaceAPI" with "POST" HTTP Request  
